@@ -21,8 +21,12 @@
             //    Console.WriteLine("That is an invalid option");
             //}
             int number;
-            Int32.TryParse(Console.ReadLine(), out number);
-            Console.WriteLine(number);
+            Console.WriteLine("Enter a number:");
+            if (Int32.TryParse(Console.ReadLine(), out number))
+
+                Console.WriteLine("You chose " + number);
+            else
+                Console.WriteLine("That is an invalid option");
 
         }
     }
